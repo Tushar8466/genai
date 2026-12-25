@@ -15,11 +15,7 @@ function Protected({ children }) {
     return <Navigate to={'/login'} />
   }
 
-  return (
-    <div>
-      
-    </div>
-  )
+  return children
 }
 
 export default Protected;
